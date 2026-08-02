@@ -29,40 +29,40 @@
   
   <ItemGroup>
     <Reference Include="Assembly-CSharp">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\Assembly-CSharp.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/Assembly-CSharp.dll</HintPath>
     </Reference>
     <Reference Include="BepInEx">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\BepInEx\core\BepInEx.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/BepInEx/core/BepInEx.dll</HintPath>
     </Reference>
     <Reference Include="BepInEx.Harmony">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\BepInEx\core\BepInEx.Harmony.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/BepInEx/core/BepInEx.Harmony.dll</HintPath>
     </Reference>
     <Reference Include="MonoMod">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\BepInEx\core\MonoMod.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/BepInEx/core/MonoMod.dll</HintPath>
     </Reference>
     <Reference Include="PerfectCulling">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\PerfectCulling.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/PerfectCulling.dll</HintPath>
     </Reference>
     <Reference Include="Unity.InputSystem">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\Unity.InputSystem.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/Unity.InputSystem.dll</HintPath>
     </Reference>
     <Reference Include="Unity.TextMeshPro">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/Unity.TextMeshPro.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\UnityEngine.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/UnityEngine.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.AssetBundleModule">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\UnityEngine.AssetBundleModule.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/UnityEngine.AssetBundleModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.ImageConversionModule">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\UnityEngine.ImageConversionModule.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/UnityEngine.ImageConversionModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.InputLegacyModule">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\UnityEngine.InputLegacyModule.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/UnityEngine.InputLegacyModule.dll</HintPath>
     </Reference>
     <Reference Include="UnityEngine.UI">
-      <HintPath>E:\SteamLibrary\steamapps\common\Here Comes Niko\Here Comes Niko!_Data\Managed\UnityEngine.UI.dll</HintPath>
+      <HintPath>/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/Here Comes Niko!_Data/Managed/UnityEngine.UI.dll</HintPath>
     </Reference>
   </ItemGroup>
   
@@ -77,7 +77,7 @@
   <Target Name="CopyDllAfterBuild" AfterTargets="Build">
     <Copy
             SourceFiles="$(TargetPath)"
-            DestinationFolder="E:\SteamLibrary\steamapps\common\Here Comes Niko\BepInEx\plugins"
+            DestinationFolder="/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/plugins"
             SkipUnchangedFiles="false" />
   </Target>
   
