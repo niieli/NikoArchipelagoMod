@@ -1022,8 +1022,8 @@ public static class Locations
         { BaseID + 1266, new Location(BaseID +1266, "CHATdirk", 4) },
         { BaseID + 1267, new Location(BaseID +1267, "CHATtrainfrog", 4) },
         { BaseID + 1268, new Location(BaseID +1268, "CHATpepperMain", 4) },
-        //{ BaseID + 1269, new Location(BaseID +1269, "frogFlowerHint1", 4) },
-        //{ BaseID + 1270, new Location(BaseID +1270, "frogFlowerHint2", 4) },
+        { BaseID + 1269, new Location(BaseID +1269, "CHATfrogFlowerHint1", 4) },
+        { BaseID + 1270, new Location(BaseID +1270, "CHATfrogFlowerHint2", 4) },
         { BaseID + 1271, new Location(BaseID +1271, "CHATVlogFrog", 4) },
         { BaseID + 1272, new Location(BaseID +1272, "CHATArcadeBone", 4) },
         { BaseID + 1273, new Location(BaseID +1273, "CHATArcade", 4) },
@@ -1324,6 +1324,8 @@ public static class Locations
         { BaseID + 2155, new Location(BaseID +2155, "CHATkappa", 3) },
         { BaseID + 2156, new Location(BaseID +2156, "CHATdog", 3) },
         { BaseID + 2157, new Location(BaseID +2157, "CHATdog2", 3) },
+        { BaseID + 2158, new Location(BaseID +2158, "CHATfrogFlowerHint1", 3) },
+        { BaseID + 2159, new Location(BaseID +2159, "CHATfrogFlowerHint2", 3) },
     };
     
     public static readonly Dictionary<long, Location> ChatsanityNikoThoughtsLocations = new()

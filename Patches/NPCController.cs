@@ -258,6 +258,8 @@ public class NpcController : MonoBehaviour
             "CHATkappa",                                            // Kappa
             "CHATdog",                                              // Dog
             "CHATdog2",                                             // Dog
+            "CHATfrogFlowerHint1",                                  // Hint Frog
+            "CHATfrogFlowerHint2"                                   // Hint Frog
         ];
     }
 

@@ -1,4 +1,5 @@
 ﻿using HarmonyLib;
+using Microsoft.Win32;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +7,8 @@ namespace NikoArchipelago.Patches;
 
 public class MainMenuPatch
 {
+    // Quick Fix for Linux users
+    private static RegistryKey _wineCheck = Registry.CurrentUser.OpenSubKey("Software\\Wine");
     [HarmonyPatch(typeof(MainMenu), "OnOpen")]
     public static class MainMenuOpenPatch
     {
@@ -16,6 +19,12 @@ public class MainMenuPatch
             GameObjectChecker.APMenu.transform.position = new Vector3((float)970.1976, (float)574.5077, 0);
             GameObjectChecker.APMenu.transform.localPosition = new Vector3((float)10.1976, (float)-61.4923, 0);
             GameObjectChecker.APMenu.SetActive(true);
+            if (_wineCheck != null)
+            {
+                Cursor.lockState = CursorLockMode.None;
+                GameObjectChecker.cursor.Visible = true;
+                Plugin.BepinLogger.LogInfo("Linux Mouse Fix applied");
+            }
             if (Gamepad.all.Count != 0)
             {
                 if (GameObjectChecker.VirtualMouse != null)

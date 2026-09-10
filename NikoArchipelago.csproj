@@ -77,7 +77,7 @@
   <Target Name="CopyDllAfterBuild" AfterTargets="Build">
     <Copy
             SourceFiles="$(TargetPath)"
-            DestinationFolder="/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/plugins"
+            DestinationFolder="/home/nieli/Shared/SteamLibrary/steamapps/common/Here Comes Niko/BepInEx/plugins/"
             SkipUnchangedFiles="false" />
   </Target>
   
