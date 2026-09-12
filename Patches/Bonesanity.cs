@@ -129,6 +129,7 @@ public class Bonesanity
             
             if (!scrWorldSaveDataContainer.instance.coinFlags.Contains("arcadeBone"))
             {
+                HasEnough();
                 if (scrTextbox.instance.isOn && scrTextbox.instance.conversation == "dogeBoneQuest")
                 {
                     if (currentBox == 0 && !_answerFix)
