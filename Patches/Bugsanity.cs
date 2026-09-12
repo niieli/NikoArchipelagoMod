@@ -152,7 +152,7 @@ public class Bugsanity
             
             if (ArchipelagoClient.BugnetAcquired)
             {
-                __instance.flightSpeed = 0.5f;
+                __instance.flightSpeed = 0.1f;
                 __instance.trigger.gameObject.SetActive(true);
                 return true;
             }
