@@ -283,7 +283,7 @@ public class NpcController : MonoBehaviour
         if (conversation is "SerschelSearch" or "SerschelHappy" or "SerschelParty") conversation = "Serschel";
         if (conversation is "LouistLost" or "LouistReward" or "LouistPost" or "LouistParty") conversation = "Louist";
         if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward" or "GabiParty") conversation = "Gabi";
-        if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BlessleyParty") conversation = "Blessley";
+        if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BlessleyParty" or "BugNoBugNet" or "BugWhereBugNet") conversation = "Blessley";
         if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
             or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" 
             or "fish0" or "fish1" or "fish2" or "fish3" or "fish4" or "FischerIdle"
@@ -433,7 +433,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Gamer";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"
@@ -501,7 +501,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Louist";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"
@@ -570,7 +570,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Gamer";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"
@@ -635,7 +635,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Detective";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"
@@ -715,7 +715,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Louist";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"
@@ -786,7 +786,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Louist";
                     if (conversation is "FlowerQuest" or "FlowerPost" or "FlowerReward")
                         conversation = "Gabi";
-                    if (conversation is "BugQuest" or "BugPost" or "BugReward")
+                    if (conversation is "BugQuest" or "BugPost" or "BugReward" or "BugNoBugNet" or "BugWhereBugNet")
                         conversation = "Blessley";
                     if (conversation is "FischerAll" or "FishsanityNotEnough" or "FishsanityFishing"
                         or "FishsanityFinal" or "FishsanityObtained" or "FischerLocationIdle" or "FishsanityNoSwimming" or "fish0"

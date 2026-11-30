@@ -14,6 +14,7 @@ using NikoArchipelago.Patches;
 using NikoArchipelago.Stuff;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Android;
 using UnityEngine.Networking;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
@@ -36,7 +37,7 @@ namespace NikoArchipelago
          */
         private const string PluginGuid = "nieli.NikoArchipelago";
         private const string PluginName = nameof(NikoArchipelago);
-        public const string PluginVersion = "0.8.8";
+        public const string PluginVersion = "0.8.9";
         
         private const string ModDisplayInfo = $"{PluginName} v{PluginVersion}";
         private const string APDisplayInfo = $"Archipelago v{ArchipelagoClient.APVersion}";
@@ -286,6 +287,7 @@ namespace NikoArchipelago
                 //Savefile is the same as SlotName & ServerPort, ':' is not allowed to be in a filename
                 //saveName = "APSave" + "_" + ArchipelagoClient.ServerData.SlotName + "_" + ArchipelagoClient.ServerData.Uri.Replace(":", ".");
                 saveName = "APSave" + "_" + ArchipelagoClient.ServerData.SlotName;
+                saveName = saveName.Replace(":", ""); //TODO: SANITIZE
                 if (scrGameSaveManager.saveName != saveName && ArchipelagoClient.Authenticated)
                 {
                     scrGameSaveManager.saveName = saveName;

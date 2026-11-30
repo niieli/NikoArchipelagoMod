@@ -27,6 +27,10 @@ public class LocalizationPatch
             {
                 __result = fishText;
             }
+            else if (BlessleyPatch.BlessleyConversation.TryGetValue(key, out var bugText))
+            {
+                __result = bugText;
+            }
             else
             {
                 __result = _missingTextString;
