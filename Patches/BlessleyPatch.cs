@@ -139,6 +139,7 @@ public class BlessleyPatch
             }
             else
             {
+                if (worldData.bugAmount < __instance.bugRequestedAmount) return false;
                 __instance.NPCQuest.SetActive(false);
                 __instance.NPCReward.SetActive(true);
             }
