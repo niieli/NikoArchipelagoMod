@@ -289,7 +289,7 @@ public class NpcController : MonoBehaviour
             or "fish0" or "fish1" or "fish2" or "fish3" or "fish4" or "FischerIdle"
             or "FischerNonFish" or "FischerOldFish" or "FischerParty")
             conversation = "Fischer";
-        if (conversation is "masterNotEnough" or "masterBuy" or "masterBought") conversation = "Master"; //Name:Master/Sensei
+        if (conversation is "masterNotEnough" or "masterBuy" or "masterBought" or "masterNoBasket" or "masterWhereBasket") conversation = "Master"; //Name:Master/Sensei
         if (conversation is "elevatorNoMoney" or "elevatorBuy" or "elevatorBought") conversation = "Elevator"; //Name:Fix Frog
         if (conversation is "VlogFrogMonth" or "VlogFrogParty") conversation = "VlogFrog";
         if (conversation is "graffitiQuestMelissa" or "graffitiRewardMelissa" or "melissaCarry" or "melissaPre"
@@ -795,7 +795,7 @@ public class NpcController : MonoBehaviour
                         conversation = "Fischer";
                     if (conversation is "hbcTravis" or "hbcTravisWin" or "hbcTravisWon")
                         conversation = "Travis";
-                    if (conversation is "masterNotEnough" or "masterBuy" or "masterBought")
+                    if (conversation is "masterNotEnough" or "masterBuy" or "masterBought" or "masterNoBasket" or "masterWhereBasket")
                         conversation = "Master";
                     if (conversation is "elevatorNoMoney" or "elevatorBuy" or "elevatorBought")
                         conversation = "Elevator";

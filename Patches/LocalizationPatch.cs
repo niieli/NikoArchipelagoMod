@@ -31,6 +31,10 @@ public class LocalizationPatch
             {
                 __result = bugText;
             }
+            else if (SecretMove.SenseiConversation.TryGetValue(key, out var senseiText))
+            {
+                __result = senseiText;
+            }
             else
             {
                 __result = _missingTextString;
