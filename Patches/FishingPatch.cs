@@ -332,6 +332,8 @@ public class FishingPatch
                 textboxTrigger.conversation = "FishsanityFishing";
                 if (!allFishCollected)
                   textboxTrigger.conversation = "FishsanityNotEnough";
+                if (__instance.finalConversation)
+                  textboxTrigger.conversation = "FishsanityFinal";
               }
               else
               {
